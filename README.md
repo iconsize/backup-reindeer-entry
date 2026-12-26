@@ -4,10 +4,11 @@
 
 # Backup Reindeer Entry
 
-One line naming Santa's backup reindeer, Subzero the
-Substitute, submitted for the make.fun bounty:
+A single line naming Santa's backup reindeer — Subzero the
+Substitute, dressed and waiting since October — entered in
+the make.fun bounty:
 https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce
 
-Run `python3 main.py` and it drops the name into
-`/output/entry.txt` (set `OUTPUT_DIR` to send it somewhere
-else while testing).
+Running `python3 main.py` writes the line to
+`/output/entry.txt`; set `OUTPUT_DIR` to redirect it while
+testing locally.

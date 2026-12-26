@@ -1,9 +1,9 @@
-# Naming Santa's backup reindeer, dressed since October.
-# Subzero waits by the sleigh for a sick call.
+# Santa's backup reindeer has a name and a standing order:
+# stay dressed, stay by the sleigh, wait for the sick call.
 import os
 from pathlib import Path
 
-# One naming line, 130 of 160 characters.
+# The naming line itself, 130 of the allowed 160 characters.
 TEXT = (
     "Subzero the Substitute: he only flies when someone calls "
     "in sick, and he has been dressed and waiting by the sleigh "
@@ -12,15 +12,15 @@ TEXT = (
 
 
 def deliver() -> Path:
-    # OUTPUT_DIR lets a local test redirect the name elsewhere.
+    # OUTPUT_DIR lets a local run send the line somewhere testable.
     folder = Path(os.environ.get("OUTPUT_DIR", "/output"))
     folder.mkdir(parents=True, exist_ok=True)
     target = folder / "entry.txt"
     target.write_text(TEXT + "\n", encoding="utf-8")
-    # Returning the path makes the __main__ printout useful in logs.
+    # Hand the path back so the main block can report it.
     return target
 
 
 if __name__ == "__main__":
-    # Deliver the reindeer's name and say where it landed.
+    # Write the reindeer's name out and print where it went.
     print(deliver())
